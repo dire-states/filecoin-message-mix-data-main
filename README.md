@@ -4,15 +4,16 @@ Messages on the Filecoin **mainnet**, counted by receiving actor type and method
 [filecoin-message-mix](https://dire-states.github.io/filecoin-message-mix/) site
 ([source](https://github.com/dire-states/filecoin-message-mix)). This file is generated on every update.
 
-Covered: height 6530801 (2026-11-09 13:20 UTC) to 6613454 (2026-12-08 06:07 UTC).
-Last update: 2026-12-08 06:17 UTC.
+Covered: height 6530801 (2026-11-09 13:20 UTC) to 6616320 (2026-12-09 06:00 UTC).
+Last update: 2026-12-09 06:10 UTC.
 Gaps (heights the node no longer had): 6538639-6551200.
 
 ## Last 30 days
 
 | Day (hourly CSV) | Messages | Top methods |
 |---|---|---|
-| [2026-12-08](days/2026/12/2026-12-08.csv) | 12,207 | miner.SubmitWindowedPoSt 3,682, evm.InvokeContract 2,866, account.Send 2,710 |
+| [2026-12-09](days/2026/12/2026-12-09.csv) | 10,881 | miner.SubmitWindowedPoSt 3,617, account.Send 3,037, evm.InvokeContract 2,430 |
+| [2026-12-08](days/2026/12/2026-12-08.csv) | 46,720 | miner.SubmitWindowedPoSt 14,208, evm.InvokeContract 12,319, account.Send 8,769 |
 | [2026-12-07](days/2026/12/2026-12-07.csv) | 49,416 | evm.InvokeContract 17,287, miner.SubmitWindowedPoSt 14,233, account.Send 9,948 |
 | [2026-12-06](days/2026/12/2026-12-06.csv) | 41,992 | miner.SubmitWindowedPoSt 14,327, evm.InvokeContract 13,776, account.Send 8,695 |
 | [2026-12-05](days/2026/12/2026-12-05.csv) | 45,925 | evm.InvokeContract 15,533, miner.SubmitWindowedPoSt 14,339, account.Send 9,744 |
