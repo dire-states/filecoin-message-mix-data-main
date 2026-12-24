@@ -4,15 +4,17 @@ Messages on the Filecoin **mainnet**, counted by receiving actor type and method
 [filecoin-message-mix](https://dire-states.github.io/filecoin-message-mix/) site
 ([source](https://github.com/dire-states/filecoin-message-mix)). This file is generated on every update.
 
-Covered: height 6530801 (2026-11-09 13:20 UTC) to 6655161 (2026-12-22 17:40 UTC).
-Last update: 2026-12-22 17:50 UTC.
+Covered: height 6530801 (2026-11-09 13:20 UTC) to 6659769 (2026-12-24 08:04 UTC).
+Last update: 2026-12-24 08:15 UTC.
 Gaps (heights the node no longer had): 6538639-6551200.
 
 ## Last 30 days
 
 | Day (hourly CSV) | Messages | Top methods |
 |---|---|---|
-| [2026-12-22](days/2026/12/2026-12-22.csv) | 42,338 | evm.InvokeContract 18,611, miner.SubmitWindowedPoSt 10,290, account.Send 5,009 |
+| [2026-12-24](days/2026/12/2026-12-24.csv) | 13,149 | miner.SubmitWindowedPoSt 4,648, evm.InvokeContract 4,235, account.Send 2,799 |
+| [2026-12-23](days/2026/12/2026-12-23.csv) | 41,127 | evm.InvokeContract 18,204, miner.SubmitWindowedPoSt 13,969, account.Send 4,337 |
+| [2026-12-22](days/2026/12/2026-12-22.csv) | 56,664 | evm.InvokeContract 27,079, miner.SubmitWindowedPoSt 14,058, account.Send 5,954 |
 | [2026-12-21](days/2026/12/2026-12-21.csv) | 49,515 | evm.InvokeContract 16,150, miner.SubmitWindowedPoSt 14,068, account.Send 6,812 |
 | [2026-12-20](days/2026/12/2026-12-20.csv) | 38,751 | miner.SubmitWindowedPoSt 14,049, evm.InvokeContract 10,949, account.Send 6,951 |
 | [2026-12-19](days/2026/12/2026-12-19.csv) | 42,356 | evm.InvokeContract 14,768, miner.SubmitWindowedPoSt 14,003, account.Send 8,012 |
@@ -40,8 +42,6 @@ Gaps (heights the node no longer had): 6538639-6551200.
 | [2026-11-27](days/2026/11/2026-11-27.csv) | 41,012 | miner.SubmitWindowedPoSt 14,390, evm.InvokeContract 12,205, account.Send 7,129 |
 | [2026-11-26](days/2026/11/2026-11-26.csv) | 45,559 | miner.SubmitWindowedPoSt 14,420, evm.InvokeContract 9,956, miner.ExtendSectorExpiration2 8,601 |
 | [2026-11-25](days/2026/11/2026-11-25.csv) | 43,260 | evm.InvokeContract 14,334, miner.SubmitWindowedPoSt 14,326, account.Send 8,845 |
-| [2026-11-24](days/2026/11/2026-11-24.csv) | 45,502 | evm.InvokeContract 15,624, miner.SubmitWindowedPoSt 14,417, account.Send 8,169 |
-| [2026-11-23](days/2026/11/2026-11-23.csv) | 42,496 | evm.InvokeContract 15,184, miner.SubmitWindowedPoSt 14,460, account.Send 7,432 |
 
 Months: [2026-12](days/2026/12) · [2026-11](days/2026/11)
 
